@@ -129,3 +129,5 @@ Contributions follow **GitHub Flow**: branch from `main`, open a pull request, m
 ## License
 
 The project has been described as MIT-licensed, but the repository has no `LICENSE` file yet. Add one to make a license apply.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
