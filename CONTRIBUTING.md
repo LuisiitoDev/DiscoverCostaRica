@@ -52,6 +52,7 @@ Docker must be running (SQL Server and Redis start in Testcontainers).
 
 ## 4. Open a pull request against `main`
 
+- Run the test suite (the commands in step 3) and make sure it passes before you open the pull request.
 - Fill in the template: what changed, why, how it was tested, and the spec or issue it implements.
 - CI (`ci.yml`) must be green. It runs the build, every test suite, the architecture rules and the 80% line/branch coverage gate.
 - Do not change the v1 response shape. The characterization tests pin it byte for byte; a breaking change needs a new API version.
