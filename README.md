@@ -113,7 +113,8 @@ DiscoverCostaRica.AppHost/          Aspire orchestration and the YARP gateway ro
 DiscoverCostaRica.ServiceDefaults/  Aspire defaults: telemetry, health, discovery, resilience
 DiscoverCostaRica.SourceGenerators/ Compile-time DI and policy registration
 tests/                    Unit, architecture, characterization, integration and gateway tests
-eng/                      Build scripts (coverage gate)
+docs/                     Architecture document (superseded by specs/006; kept for history)
+eng/                      Build scripts: check-coverage.sh enforces the minimum line and branch coverage
 ```
 
 ## Spec-Driven Development
