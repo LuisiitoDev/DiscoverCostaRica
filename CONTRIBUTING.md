@@ -1,5 +1,7 @@
 # Contributing
 
+Tourism catalog APIs for Costa Rica (provinces, cantons and districts, beaches, volcanoes, traditions and dishes) built as **.NET 10 microservices** on **Clean Architecture**, orchestrated with **.NET Aspire** and deployed to **Azure Container Apps**.
+
 This repository follows **[GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow)**:
 `main` is always deployable, every change goes through a short-lived branch and a pull request, and
 whatever is merged to `main` is deployed.
